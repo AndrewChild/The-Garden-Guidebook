@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1617"
+   width="4096"
+   height="5440"
+   viewBox="0 0 4096 5440"
+   sodipodi:docname="LightCave.svg"
+   inkscape:version="1.2 (dc2aedaf03, 2022-05-15)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1621" />
+  <sodipodi:namedview
+     id="namedview1619"
+     pagecolor="#ffffff"
+     bordercolor="#cccccc"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="1"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="0.16047794"
+     inkscape:cx="1305.4754"
+     inkscape:cy="2723.1157"
+     inkscape:window-width="1920"
+     inkscape:window-height="1027"
+     inkscape:window-x="-8"
+     inkscape:window-y="379"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1623" />
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Image"
+     id="g1623">
+    <image
+       width="4096"
+       height="5440"
+       preserveAspectRatio="none"
+       xlink:href="LightCave.jpg"
+       id="image1625" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       d="M 2629.6449,2417.7778 C 1869.4158,1564.0779 1819.5647,710.37801 1888.11,423.73425"
+       id="path1744"
+       sodipodi:nodetypes="cc" />
+    <ellipse
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       id="path1746"
+       cx="2059.4731"
+       cy="1514.2268"
+       rx="71.660942"
+       ry="49.851089" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       d="M 3626.6667,4249.8053 C 2710.6529,3389.874 3053.3792,2934.9828 2623.4135,2405.315"
+       id="path1748" />
+    <ellipse
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       id="path1750"
+       cx="3056.4949"
+       cy="3480.229"
+       rx="65.42955"
+       ry="59.198166" />
+  </g>
+</svg>

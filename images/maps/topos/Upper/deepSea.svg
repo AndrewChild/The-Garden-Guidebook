@@ -27,8 +27,8 @@
      inkscape:deskcolor="#d1d1d1"
      showgrid="false"
      inkscape:zoom="0.93468951"
-     inkscape:cx="492.67698"
-     inkscape:cy="467.53494"
+     inkscape:cx="364.2921"
+     inkscape:cy="468.60481"
      inkscape:window-width="1920"
      inkscape:window-height="1027"
      inkscape:window-x="-8"
@@ -70,14 +70,14 @@
        ry="17.117985" />
     <path
        style="fill:none;stroke:#ff0000;stroke-width:5"
-       d="M 794.91638,630.15578 C 829.15235,472.88431 862.08798,502.90477 834.50172,409.76174 812.75785,336.34511 878.36655,276.0275 847.34021,207.55556"
+       d="M 758.54066,644.06414 C 792.77663,486.79267 809.66415,494.34578 802.4055,394.7835 796.83797,318.41728 878.36655,276.0275 847.34021,207.55556"
        id="path451"
        sodipodi:nodetypes="csc" />
     <ellipse
        style="fill:none;stroke:#ff0000;stroke-width:5"
        id="path453"
-       cx="830.22223"
-       cy="387.82932"
+       cx="824.87286"
+       cy="314.008"
        rx="9.6288662"
        ry="12.303551" />
     <path
@@ -99,5 +99,16 @@
        height="773.51892"
        x="36.375717"
        y="33.166096" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       d="M 803.47537,421.53035 C 799.19587,314.54295 723.23482,247.14089 703.97709,195.78694 684.71936,144.43299 670.81099,86.659794 670.81099,86.659794"
+       id="path1597" />
+    <ellipse
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       id="path1599"
+       cx="738.21307"
+       cy="253.02519"
+       rx="14.978236"
+       ry="13.373425" />
   </g>
 </svg>

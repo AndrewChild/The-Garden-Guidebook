@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1105"
+   width="5440"
+   height="4096"
+   viewBox="0 0 5440 4096"
+   sodipodi:docname="BITW_corner.svg"
+   inkscape:version="1.2 (dc2aedaf03, 2022-05-15)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1109" />
+  <sodipodi:namedview
+     id="namedview1107"
+     pagecolor="#ffffff"
+     bordercolor="#cccccc"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="1"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="0.10656738"
+     inkscape:cx="2594.6025"
+     inkscape:cy="1642.1535"
+     inkscape:window-width="1536"
+     inkscape:window-height="811"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1111" />
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Image"
+     id="g1111">
+    <image
+       width="5440"
+       height="4096"
+       preserveAspectRatio="none"
+       xlink:href="BITW_corner.jpg"
+       id="image1113" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       d="m 1726.6071,2092.5727 c 384.7331,-600.559 581.7915,-1065.0538 473.8786,-1341.87396"
+       id="path1232" />
+    <ellipse
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       id="path1234"
+       cx="2055.0378"
+       cy="1489.6678"
+       rx="107.91294"
+       ry="86.799545" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       d="M 4213.2967,3349.9931 C 4377.5121,2669.6724 3766.8344,2500.4758 3410.9874,2416.3116 2983.6873,2315.2475 2106.6483,1412.252 2228.6368,1055.6701"
+       id="path1236"
+       sodipodi:nodetypes="csc" />
+    <ellipse
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       id="path1238"
+       cx="3228.0046"
+       cy="2331.8579"
+       rx="79.761742"
+       ry="107.91294" />
+    <rect
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       id="rect1249"
+       width="4579.2622"
+       height="3837.9473"
+       x="441.03552"
+       y="56.302406" />
+  </g>
+</svg>

@@ -10,16 +10,16 @@
     <ns0:path id="path742_clone" style="fill:none;stroke:#FFFFFF;stroke-width:11.62;stroke-dasharray:49.8, 49.8" d="M 521.97022,992.62314 C 554.2268,859.19817 714.04353,681.78694 832.80642,667.12485 951.5693,652.46277 1046.8729,561.55785 1046.8729,561.55785" />
     <ns0:path id="path292_clone" style="fill:none;stroke:#FFFFFF;stroke-width:11.62;stroke-dasharray:49.8, 49.8" d="M 582.08477,906.11684 C 844.53608,824.00916 911.98167,746.30011 911.98167,746.30011" />
     <ns0:circle id="path740" style="fill:#b8860b;fill-opacity:1;stroke:#FFFFFF;stroke-width:4.9799999999999995;stroke-dasharray:none;stroke-opacity:1" cx="748.49945" cy="569.62201" r="51.9912" />
-    <ns0:text id="path740_label" style="font-size:37.3333px;fill:#ffffff;fill-opacity:1;stroke:#ff0000;stroke-width:1.66;stroke-dasharray:none;stroke-opacity:1" x="731.46785" y="593.52601">
-      <ns0:text id="path740_text" x="731.46785" y="593.52601" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:59.76px;font-family:Arial;-inkscape-font-specification:'Arial Bold';fill:#FFFFFF;fill-opacity:1;stroke:none">9</ns0:text>
+    <ns0:text id="path740_label" style="font-size:37.3333px;fill:#ffffff;fill-opacity:1;stroke:#ff0000;stroke-width:1.66;stroke-dasharray:none;stroke-opacity:1" x="714.43625" y="593.52601">
+      <ns0:text id="path740_text" x="714.43625" y="593.52601" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:59.76px;font-family:Arial;-inkscape-font-specification:'Arial Bold';fill:#FFFFFF;fill-opacity:1;stroke:none">10</ns0:text>
     </ns0:text>
     <ns0:circle id="path454" style="fill:#4169e1;fill-opacity:1;stroke:#FFFFFF;stroke-width:4.9799999999999995;stroke-dasharray:none;stroke-opacity:1" cx="796.88428" cy="824.00916" r="51.9912" />
     <ns0:text id="path454_label" style="font-size:37.3333px;fill:#ffffff;fill-opacity:1;stroke:#ff0000;stroke-width:1.66;stroke-dasharray:none;stroke-opacity:1" x="762.8210799999999" y="847.91316">
-      <ns0:text id="path454_text" x="762.8210799999999" y="847.91316" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:59.76px;font-family:Arial;-inkscape-font-specification:'Arial Bold';fill:#FFFFFF;fill-opacity:1;stroke:none">11</ns0:text>
+      <ns0:text id="path454_text" x="762.8210799999999" y="847.91316" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:59.76px;font-family:Arial;-inkscape-font-specification:'Arial Bold';fill:#FFFFFF;fill-opacity:1;stroke:none">12</ns0:text>
     </ns0:text>
     <ns0:circle id="path744" style="fill:#b8860b;fill-opacity:1;stroke:#FFFFFF;stroke-width:4.9799999999999995;stroke-dasharray:none;stroke-opacity:1" cx="942.03894" cy="634.13519" r="51.9912" />
     <ns0:text id="path744_label" style="font-size:37.3333px;fill:#ffffff;fill-opacity:1;stroke:#ff0000;stroke-width:1.66;stroke-dasharray:none;stroke-opacity:1" x="907.97574" y="658.03919">
-      <ns0:text id="path744_text" x="907.97574" y="658.03919" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:59.76px;font-family:Arial;-inkscape-font-specification:'Arial Bold';fill:#FFFFFF;fill-opacity:1;stroke:none">10</ns0:text>
+      <ns0:text id="path744_text" x="907.97574" y="658.03919" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:59.76px;font-family:Arial;-inkscape-font-specification:'Arial Bold';fill:#FFFFFF;fill-opacity:1;stroke:none">11</ns0:text>
     </ns0:text>
   </ns0:g>
 </ns0:svg>

@@ -1,0 +1,19 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns1="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:ns2="http://www.inkscape.org/namespaces/inkscape" xmlns:ns3="http://www.w3.org/1999/xlink" version="1.1" id="svg1105" width="4579.2622" height="3837.9473" viewBox="441.03552 56.302406 4579.2622 3837.9473" ns1:docname="BITW_corner.svg" ns2:version="1.2 (dc2aedaf03, 2022-05-15)">
+  <ns0:defs id="defs1109" />
+  <ns1:namedview id="namedview1107" pagecolor="#ffffff" bordercolor="#cccccc" borderopacity="1" ns2:showpageshadow="0" ns2:pageopacity="1" ns2:pagecheckerboard="0" ns2:deskcolor="#d1d1d1" showgrid="false" ns2:zoom="0.10656738" ns2:cx="2594.6025" ns2:cy="1642.1535" ns2:window-width="1536" ns2:window-height="811" ns2:window-x="1912" ns2:window-y="-8" ns2:window-maximized="1" ns2:current-layer="g1111" />
+  <ns0:g ns2:groupmode="layer" ns2:label="Image" id="g1111">
+    <ns0:image width="5440" height="4096" preserveAspectRatio="none" ns3:href="BITW_corner.jpg" id="image1113" />
+    <ns0:path style="fill:none;stroke:#000000;stroke-width:34.51;stroke-dasharray:none" d="m 1726.6071,2092.5727 c 384.7331,-600.559 581.7915,-1065.0538 473.8786,-1341.87396" id="path1232" />
+    <ns0:path style="fill:none;stroke:#000000;stroke-width:34.51;stroke-dasharray:none" d="M 4213.2967,3349.9931 C 4377.5121,2669.6724 3766.8344,2500.4758 3410.9874,2416.3116 2983.6873,2315.2475 2106.6483,1412.252 2228.6368,1055.6701" id="path1236" ns1:nodetypes="csc" />
+    <ns0:path id="path1232_clone" style="fill:none;stroke:#FFFFFF;stroke-width:34.51;stroke-dasharray:147.89999999999998, 147.89999999999998" d="m 1726.6071,2092.5727 c 384.7331,-600.559 581.7915,-1065.0538 473.8786,-1341.87396" />
+    <ns0:path id="path1236_clone" style="fill:none;stroke:#FFFFFF;stroke-width:34.51;stroke-dasharray:147.89999999999998, 147.89999999999998" d="M 4213.2967,3349.9931 C 4377.5121,2669.6724 3766.8344,2500.4758 3410.9874,2416.3116 2983.6873,2315.2475 2106.6483,1412.252 2228.6368,1055.6701" />
+    <ns0:circle id="path1234" style="fill:#000000;fill-opacity:1;stroke:#FFFFFF;stroke-width:14.79;stroke-dasharray:none;stroke-opacity:1" cx="2055.0378" cy="1489.6678" r="154.4076" />
+    <ns0:text id="path1234_label" style="font-size:37.3333px;fill:#ffffff;fill-opacity:1;stroke:#ff0000;stroke-width:4.93;stroke-dasharray:none;stroke-opacity:1" x="2004.4560000000001" y="1560.6598">
+      <ns0:text id="path1234_text" x="2004.4560000000001" y="1560.6598" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:177.48px;font-family:Arial;-inkscape-font-specification:'Arial Bold';fill:#FFFFFF;fill-opacity:1;stroke:none">6</ns0:text>
+    </ns0:text>
+    <ns0:circle id="path1238" style="fill:#000000;fill-opacity:1;stroke:#FFFFFF;stroke-width:14.79;stroke-dasharray:none;stroke-opacity:1" cx="3228.0046" cy="2331.8579" r="154.4076" />
+    <ns0:text id="path1238_label" style="font-size:37.3333px;fill:#ffffff;fill-opacity:1;stroke:#ff0000;stroke-width:4.93;stroke-dasharray:none;stroke-opacity:1" x="3126.8410000000003" y="2402.8499">
+      <ns0:text id="path1238_text" x="3126.8410000000003" y="2402.8499" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:177.48px;font-family:Arial;-inkscape-font-specification:'Arial Bold';fill:#FFFFFF;fill-opacity:1;stroke:none">7a</ns0:text>
+    </ns0:text>
+  </ns0:g>
+</ns0:svg>

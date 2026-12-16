@@ -1,0 +1,19 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns1="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:ns2="http://www.inkscape.org/namespaces/inkscape" xmlns:ns3="http://www.w3.org/1999/xlink" version="1.1" id="svg1617" width="4096" height="5440" viewBox="0 0 4096 5440" ns1:docname="LightCave.svg" ns2:version="1.2 (dc2aedaf03, 2022-05-15)">
+  <ns0:defs id="defs1621" />
+  <ns1:namedview id="namedview1619" pagecolor="#ffffff" bordercolor="#cccccc" borderopacity="1" ns2:showpageshadow="0" ns2:pageopacity="1" ns2:pagecheckerboard="0" ns2:deskcolor="#d1d1d1" showgrid="false" ns2:zoom="0.16047794" ns2:cx="1305.4754" ns2:cy="2723.1157" ns2:window-width="1920" ns2:window-height="1027" ns2:window-x="-8" ns2:window-y="379" ns2:window-maximized="1" ns2:current-layer="g1623" />
+  <ns0:g ns2:groupmode="layer" ns2:label="Image" id="g1623">
+    <ns0:image width="4096" height="5440" preserveAspectRatio="none" ns3:href="LightCave.jpg" id="image1625" />
+    <ns0:path style="fill:none;stroke:#4169e1;stroke-width:30.87;stroke-dasharray:none" d="M 2629.6449,2417.7778 C 1869.4158,1564.0779 1819.5647,710.37801 1888.11,423.73425" id="path1744" ns1:nodetypes="cc" />
+    <ns0:path style="fill:none;stroke:#b8860b;stroke-width:30.87;stroke-dasharray:none" d="M 3626.6667,4249.8053 C 2710.6529,3389.874 3053.3792,2934.9828 2623.4135,2405.315" id="path1748" />
+    <ns0:path id="path1744_clone" style="fill:none;stroke:#FFFFFF;stroke-width:30.87;stroke-dasharray:132.3, 132.3" d="M 2629.6449,2417.7778 C 1869.4158,1564.0779 1819.5647,710.37801 1888.11,423.73425" />
+    <ns0:path id="path1748_clone" style="fill:none;stroke:#FFFFFF;stroke-width:30.87;stroke-dasharray:132.3, 132.3" d="M 3626.6667,4249.8053 C 2710.6529,3389.874 3053.3792,2934.9828 2623.4135,2405.315" />
+    <ns0:circle id="path1746" style="fill:#4169e1;fill-opacity:1;stroke:#FFFFFF;stroke-width:13.23;stroke-dasharray:none;stroke-opacity:1" cx="2059.4731" cy="1514.2268" r="138.1212" />
+    <ns0:text id="path1746_label" style="font-size:37.3333px;fill:#ffffff;fill-opacity:1;stroke:#ff0000;stroke-width:4.41;stroke-dasharray:none;stroke-opacity:1" x="2014.2265000000002" y="1577.7307999999998">
+      <ns0:text id="path1746_text" x="2014.2265000000002" y="1577.7307999999998" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:158.76px;font-family:Arial;-inkscape-font-specification:'Arial Bold';fill:#FFFFFF;fill-opacity:1;stroke:none">8</ns0:text>
+    </ns0:text>
+    <ns0:circle id="path1750" style="fill:#b8860b;fill-opacity:1;stroke:#FFFFFF;stroke-width:13.23;stroke-dasharray:none;stroke-opacity:1" cx="3056.4949" cy="3480.229" r="138.1212" />
+    <ns0:text id="path1750_label" style="font-size:37.3333px;fill:#ffffff;fill-opacity:1;stroke:#ff0000;stroke-width:4.41;stroke-dasharray:none;stroke-opacity:1" x="2966.0017000000003" y="3543.7329999999997">
+      <ns0:text id="path1750_text" x="2966.0017000000003" y="3543.7329999999997" style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:158.76px;font-family:Arial;-inkscape-font-specification:'Arial Bold';fill:#FFFFFF;fill-opacity:1;stroke:none">8a</ns0:text>
+    </ns0:text>
+  </ns0:g>
+</ns0:svg>

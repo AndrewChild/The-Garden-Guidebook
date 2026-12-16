@@ -2,6 +2,10 @@
 ## Things that can be done at home
 - Draw topo for cabbage patch
 - write descriptions for placeholder routes
+- kaya
+  - add other routes next to venerator
+  - remove projects
+  - add FAs
 
 ## Things that I'm not sure if I should add
 - Consider rearranging all routes to read left to right (right now cliff reads right to left)/counter clockwise around formation
@@ -38,7 +42,6 @@
 ### Garden Main
 Routes to add:
 - earned V2s?
-- Eskimo Roll
 - Ed's Cave
 
 Topos to redo:
@@ -66,6 +69,7 @@ Routes to add
 - Fuzzy Dice boulder
 - Freedom of the Press
 - Surfs Up
+- Amputation
 
 ### Quartzville Creek
 

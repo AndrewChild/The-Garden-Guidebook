@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg2"
+   width="5440"
+   height="4096"
+   viewBox="0 0 5440 4096"
+   sodipodi:docname="Venerator.svg"
+   inkscape:version="1.2 (dc2aedaf03, 2022-05-15)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs6" />
+  <sodipodi:namedview
+     id="namedview4"
+     pagecolor="#ffffff"
+     bordercolor="#cccccc"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="1"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="0.21313477"
+     inkscape:cx="2160.6048"
+     inkscape:cy="2425.6953"
+     inkscape:window-width="1920"
+     inkscape:window-height="1027"
+     inkscape:window-x="-8"
+     inkscape:window-y="379"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g8" />
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Image"
+     id="g8">
+    <image
+       width="5440"
+       height="4096"
+       preserveAspectRatio="none"
+       xlink:href="Venerator.jpg"
+       id="image10" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       d="M 3045.0218,2871.4226 C 2852.6552,2683.748 2679.0561,1534.2405 2796.3528,891.45475"
+       id="path293"
+       sodipodi:nodetypes="cc" />
+    <ellipse
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       id="path394"
+       cx="2925.3792"
+       cy="2632.1375"
+       rx="58.648338"
+       ry="56.302406" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       d="M 638.09393,3730.0344 C 1008.7514,3528.2841 1102.5888,2679.0561 1693.764,2374.0847 2284.9393,2069.1134 2815.1203,2036.2703 2754.126,1548.3161"
+       id="path951"
+       sodipodi:nodetypes="csc" />
+    <ellipse
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       id="path1002"
+       cx="1149.5074"
+       cy="2979.3357"
+       rx="75.069878"
+       ry="56.302406" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       d="M 1154.1993,3612.7377 C 989.98396,3504.8247 891.45475,3471.9817 980.60023,3284.307"
+       id="path1004" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       d="m 1013.4433,3232.6964 c 140.756,-337.8144 957.1409,-121.9885 1215.1936,-136.0641 258.0527,-14.0756 652.1695,-492.646 624.0183,-764.7743"
+       id="path1006" />
+    <ellipse
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       id="path1008"
+       cx="1942.433"
+       cy="3077.8647"
+       rx="75.069878"
+       ry="70.378006" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       d="m 2266.1718,3687.8076 c -65.6861,-276.8202 51.6106,-572.4078 201.7503,-703.7801"
+       id="path1010" />
+    <ellipse
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       id="path1012"
+       cx="2254.4421"
+       cy="3420.3711"
+       rx="68.032074"
+       ry="46.918671" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       d="m 3453.2142,3622.1214 c -112.6048,-609.9427 164.2153,-1201.118 -4.6919,-1459.1707"
+       id="path1014"
+       sodipodi:nodetypes="cc" />
+    <ellipse
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       id="path1016"
+       cx="3450.8682"
+       cy="2962.9141"
+       rx="91.491409"
+       ry="82.107674" />
+    <rect
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       id="rect1086"
+       width="3988.0869"
+       height="4030.314"
+       x="145.44788"
+       y="60.994274" />
+  </g>
+</svg>
