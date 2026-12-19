@@ -143,7 +143,6 @@ Variation(name='Deliverance Low Start Project',
           parent=book.routes['Deliverance'],
           description='Logical start all the way at the bottom of the right facing rib. Link into the Mondorail for maximal points.') 
 Variation(name='Sunk in the Mist',
-          item_id='Deliverance Low',
           grade=10,
           parent=book.routes['Deliverance'],
           description='Start as for Deliverance end on Mondorail.') 

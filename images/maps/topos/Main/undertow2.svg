@@ -27,8 +27,8 @@
      inkscape:deskcolor="#d1d1d1"
      showgrid="false"
      inkscape:zoom="0.65908242"
-     inkscape:cx="691.87098"
-     inkscape:cy="271.5897"
+     inkscape:cx="512.07556"
+     inkscape:cy="758.63046"
      inkscape:window-width="1536"
      inkscape:window-height="811"
      inkscape:window-x="1912"
@@ -137,5 +137,16 @@
        cy="194.96803"
        rx="23.517544"
        ry="28.069326" />
+    <path
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       d="M 606.90437,822.35542 C 591.73176,757.1132 769.25129,737.38881 769.25129,605.38711"
+       id="path2031" />
+    <ellipse
+       style="fill:none;stroke:#ff0000;stroke-width:10"
+       id="path2033"
+       cx="713.11261"
+       cy="716.90576"
+       rx="19.724392"
+       ry="15.93124" />
   </g>
 </svg>

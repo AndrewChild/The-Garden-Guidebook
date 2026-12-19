@@ -957,6 +957,8 @@ Topo(name='Undertow2',
      size='f',
      format_options=['fill_to_bottom'],
      routes={
+         'path2033':book.climbs['Shake it Out Sit Start'],
+         'path2031':book.climbs['Shake it Out Sit Start'],
          'path932':book.climbs['Silly Steep Mantle'],
          'path942':book.climbs['Silly Steep Mantle'],
          'path938':book.climbs['Undertow'],
